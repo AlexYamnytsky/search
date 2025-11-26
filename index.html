@@ -310,6 +310,27 @@
             font-style: italic;
         }
 
+        .favorite-btn {
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            padding: 5px;
+            transition: transform 0.2s;
+        }
+
+        .favorite-btn:hover {
+            transform: scale(1.2);
+        }
+
+        .favorite-btn.active {
+            color: #ff6b6b;
+        }
+
+        .favorite-btn:not(.active) {
+            color: #ddd;
+        }
+
         @media (max-width: 968px) {
             .main-container {
                 grid-template-columns: 1fr;
@@ -384,14 +405,6 @@
             </div>
 
             <div class="filter-group">
-                <label>Language</label>
-                <div class="checkbox-group">
-                    <label><input type="checkbox"> English</label>
-                    <label><input type="checkbox"> Finnish</label>
-                </div>
-            </div>
-
-            <div class="filter-group">
                 <label>Study Level</label>
                 <div class="checkbox-group">
                     <label><input type="checkbox"> Bachelor's</label>
@@ -442,7 +455,10 @@
                         <h3 class="internship-title">Communications Intern</h3>
                         <div class="company-name">Sanoma Media Finland Oy</div>
                     </div>
-                    <div class="posted-date">Posted 2 days ago</div>
+                    <div style="display: flex; align-items: center; gap: 15px;">
+                        <div class="posted-date">Posted 2 days ago</div>
+                        <button class="favorite-btn" onclick="this.classList.toggle('active')" title="Add to favorites">♥</button>
+                    </div>
                 </div>
                 
                 <div class="internship-tags">
@@ -450,6 +466,7 @@
                     <span class="tag">Helsinki</span>
                     <span class="tag">3-6 months</span>
                     <span class="tag">Paid</span>
+                    <span class="tag">Finnish</span>
                 </div>
 
                 <p class="internship-description">
@@ -484,7 +501,10 @@
                         <h3 class="internship-title">HR Intern</h3>
                         <div class="company-name">Kesko Corporation</div>
                     </div>
-                    <div class="posted-date">Posted 5 days ago</div>
+                    <div style="display: flex; align-items: center; gap: 15px;">
+                        <div class="posted-date">Posted 5 days ago</div>
+                        <button class="favorite-btn" onclick="this.classList.toggle('active')" title="Add to favorites">♥</button>
+                    </div>
                 </div>
                 
                 <div class="internship-tags">
@@ -492,6 +512,7 @@
                     <span class="tag">Espoo</span>
                     <span class="tag">6+ months</span>
                     <span class="tag">Paid</span>
+                    <span class="tag">English</span>
                 </div>
 
                 <p class="internship-description">
@@ -526,7 +547,10 @@
                         <h3 class="internship-title">Museum Intern</h3>
                         <div class="company-name">National Museum of Finland</div>
                     </div>
-                    <div class="posted-date">Posted 1 week ago</div>
+                    <div style="display: flex; align-items: center; gap: 15px;">
+                        <div class="posted-date">Posted 1 week ago</div>
+                        <button class="favorite-btn" onclick="this.classList.toggle('active')" title="Add to favorites">♥</button>
+                    </div>
                 </div>
                 
                 <div class="internship-tags">
@@ -534,6 +558,7 @@
                     <span class="tag">Helsinki</span>
                     <span class="tag">3-6 months</span>
                     <span class="tag">Paid</span>
+                    <span class="tag">Finnish</span>
                 </div>
 
                 <p class="internship-description">
@@ -568,7 +593,10 @@
                         <h3 class="internship-title">Marketing Intern</h3>
                         <div class="company-name">Fazer Group</div>
                     </div>
-                    <div class="posted-date">Posted 2 weeks ago</div>
+                    <div style="display: flex; align-items: center; gap: 15px;">
+                        <div class="posted-date">Posted 2 weeks ago</div>
+                        <button class="favorite-btn" onclick="this.classList.toggle('active')" title="Add to favorites">♥</button>
+                    </div>
                 </div>
                 
                 <div class="internship-tags">
@@ -576,6 +604,7 @@
                     <span class="tag">Helsinki</span>
                     <span class="tag">3-6 months</span>
                     <span class="tag">Paid</span>
+                    <span class="tag">English</span>
                 </div>
 
                 <p class="internship-description">
@@ -610,7 +639,10 @@
                         <h3 class="internship-title">Wellbeing Services Intern</h3>
                         <div class="company-name">Mehiläinen Ltd</div>
                     </div>
-                    <div class="posted-date">Posted 3 weeks ago</div>
+                    <div style="display: flex; align-items: center; gap: 15px;">
+                        <div class="posted-date">Posted 3 weeks ago</div>
+                        <button class="favorite-btn" onclick="this.classList.toggle('active')" title="Add to favorites">♥</button>
+                    </div>
                 </div>
                 
                 <div class="internship-tags">
@@ -618,6 +650,7 @@
                     <span class="tag">Tampere</span>
                     <span class="tag">6+ months</span>
                     <span class="tag">Paid</span>
+                    <span class="tag">Finnish</span>
                 </div>
 
                 <p class="internship-description">
